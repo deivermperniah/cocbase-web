@@ -1,6 +1,15 @@
-# cocbase
+# cocbase · Web
 
 Web para explorar y compartir bases de Clash of Clans: catálogo, favoritos, aportes de la comunidad y panel de administración.
+
+🔗 Demo: https://cocbase.vercel.app/
+
+## Qué se puede hacer
+
+- **Explorar y filtrar** el catálogo de bases por tipo y otras etiquetas.
+- **Guardar favoritos** y consultarlos en una vista propia.
+- **Contribuir** enviando bases con imagen para revisión.
+- **Administrar** bases, aportes y usuarios según el rol (usuario / admin).
 
 ## Stack
 
