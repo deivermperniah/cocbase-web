@@ -10,7 +10,7 @@ export const LEGAL_NOTICE: LegalSection[] = [
   },
   {
     title: "Finalidad",
-    body: "El sitio pone a disposición de la comunidad una colección de bases organizadas por nivel de ayuntamiento (del 3 al 18) y por categoría: Guerra, Liga, Competitivo y Mejora. Cualquier visitante puede consultar las bases publicadas y copiarlas en el juego mediante su enlace oficial. Los usuarios registrados pueden además guardar bases en favoritos y enviar sus propios diseños, que se publican solo después de ser revisados por un administrador.",
+    body: "El sitio pone a disposición de la comunidad una colección de bases organizadas por nivel de ayuntamiento (del 3 al 19) y por categoría: Guerra, Liga, Competitivo y Mejora. Cualquier visitante puede consultar las bases publicadas y copiarlas en el juego mediante su enlace oficial. Los usuarios registrados pueden además guardar bases en favoritos y enviar sus propios diseños, que se publican solo después de ser revisados por un administrador.",
   },
   {
     title: "Propiedad intelectual",
