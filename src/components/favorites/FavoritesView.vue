@@ -61,7 +61,7 @@ async function unfavorite(id: string) {
           <template #actions="{ base, openDetails }">
             <div class="flex gap-2">
               <CopyBaseButton :link="base.link" />
-              <IconButton :icon="IconHeartFill" tone="danger" @click="unfavorite(base.id)" />
+              <IconButton :icon="IconHeartFill" tone="active" @click="unfavorite(base.id)" />
               <IconButton :icon="IconMore" @click="openDetails" />
             </div>
           </template>
