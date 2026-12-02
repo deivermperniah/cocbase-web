@@ -25,6 +25,8 @@
 - `src/components/<sección>/`: componentes de cada sección (bases, favorites, contribute, admin, auth, layout, home).
 - `src/lib/`: lógica y consultas a Supabase, agrupadas por tema (auth, bases, favorites, admin, storage, image, navigation, toast, constants).
 - `src/data/`: textos estáticos (legales).
+- `src/assets/images/`: imágenes optimizadas por Astro (ayuntamientos, bases de ejemplo).
+- `public/`: fuentes y archivos servidos tal cual.
 
 ## Convenciones
 
