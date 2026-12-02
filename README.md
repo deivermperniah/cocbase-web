@@ -6,10 +6,10 @@ Web para explorar y compartir bases de Clash of Clans: catálogo, favoritos, apo
 
 ## Qué se puede hacer
 
-- **Explorar y filtrar** el catálogo de bases por tipo y otras etiquetas.
+- **Explorar y filtrar** el catálogo de bases por nivel de ayuntamiento y tipo.
 - **Guardar favoritos** y consultarlos en una vista propia.
 - **Contribuir** enviando bases con imagen para revisión.
-- **Administrar** bases, aportes y usuarios según el rol (usuario / admin).
+- **Administrar** según el rol (usuario / admin): revisar aportes, borrar bases y gestionar imágenes.
 
 ## Stack
 
