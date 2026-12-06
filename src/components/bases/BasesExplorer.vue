@@ -111,12 +111,7 @@ onMounted(() => {
 
 <template>
   <div class="space-y-page">
-    <PageHeader
-      :title="level ? `Bases para Ayuntamiento ${level}` : 'Bases'"
-      :subtitle="
-        level ? `Bases de guerra, liga, competitivo y mejora para TH${level}, listas para copiar en el juego.` : ''
-      "
-    >
+    <PageHeader title="Bases">
       <template #actions>
         <button
           type="button"
