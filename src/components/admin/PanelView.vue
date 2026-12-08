@@ -105,7 +105,10 @@ function handleNewBase() {
             <p class="text-sm text-white">{{ link.name }}</p>
             <p class="truncate text-xs text-muted-foreground">{{ link.description }}</p>
           </div>
-          <CountBadge v-if="link.href === '/comunidad'" :count="stats?.pending" />
+          <template v-if="link.href === '/comunidad'">
+            <span v-if="loading && !stats" class="skeleton h-5 w-5 shrink-0 rounded-full"></span>
+            <CountBadge v-else :count="stats?.pending" />
+          </template>
           <IconCaret class="h-4 w-4 shrink-0 text-muted-foreground group-hover:text-primary" />
         </a>
       </div>
