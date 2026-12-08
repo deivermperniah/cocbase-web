@@ -1,9 +1,6 @@
-import { ref } from "vue";
 import { supabase } from "@/lib/supabase";
 import { getPublicUrl, getStoragePath, removeImage } from "@/lib/storage";
 import { BASE_TYPES, type BaseStatus, type BaseType } from "@/lib/constants";
-
-export const pendingCount = ref(0);
 
 async function countBases(filters: { status: BaseStatus; type?: BaseType }) {
   let query = supabase.from("bases").select("id", { count: "exact", head: true }).eq("status", filters.status);
@@ -13,17 +10,12 @@ async function countBases(filters: { status: BaseStatus; type?: BaseType }) {
   return count ?? 0;
 }
 
-export async function refreshPendingCount() {
-  pendingCount.value = await countBases({ status: "pending" });
-}
-
 export async function fetchDashboardStats() {
   const [approved, pending, ...byType] = await Promise.all([
     countBases({ status: "approved" }),
     countBases({ status: "pending" }),
     ...BASE_TYPES.map((type) => countBases({ status: "approved", type })),
   ]);
-  pendingCount.value = pending;
   return {
     approved,
     pending,
@@ -38,7 +30,6 @@ export async function reviewBase(id: string, status: "approved" | "rejected", no
     .eq("id", id)
     .select("id");
   if (error || !data?.length) throw error ?? new Error("Base no actualizada");
-  pendingCount.value = Math.max(0, pendingCount.value - 1);
 }
 
 export async function fetchUsedImageUrls() {

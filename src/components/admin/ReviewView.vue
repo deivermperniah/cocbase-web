@@ -12,7 +12,7 @@ import ConfirmModal from "@/components/ui/ConfirmModal.vue";
 import EmptyState from "@/components/ui/EmptyState.vue";
 import IconButton from "@/components/ui/IconButton.vue";
 import PageHeader from "@/components/ui/PageHeader.vue";
-import { pendingCount, reviewBase } from "@/lib/admin";
+import { reviewBase } from "@/lib/admin";
 import { fetchPendingBases, formatRelativeDate, type Base } from "@/lib/bases";
 import { toast } from "@/lib/toast";
 
@@ -28,7 +28,6 @@ async function load() {
   loadError.value = false;
   try {
     pending.value = await fetchPendingBases();
-    pendingCount.value = pending.value.length;
   } catch (error) {
     console.error("Error fetching pending bases:", error);
     loadError.value = true;
