@@ -1,7 +1,6 @@
 ---
 import "@/styles/global.css";
 import ToastContainer from "@/components/layout/ToastContainer.vue";
-import Snowfall from "@/components/layout/Snowfall.astro";
 import type { Access } from "@/lib/auth";
 
 interface Props {
@@ -35,7 +34,6 @@ const { title, access = null } = Astro.props;
   </head>
   <body>
     <slot />
-    <Snowfall />
     <ToastContainer client:load />
   </body>
 </html>
