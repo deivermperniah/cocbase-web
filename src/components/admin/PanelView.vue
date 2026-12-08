@@ -45,7 +45,7 @@ function handleNewBase() {
 </script>
 
 <template>
-  <div class="space-y-page">
+  <div class="admin-only space-y-page">
     <PageHeader title="Panel">
       <template #actions>
         <AppButton :icon="IconPlus" @click="isNewBaseOpen = true">Nueva base</AppButton>

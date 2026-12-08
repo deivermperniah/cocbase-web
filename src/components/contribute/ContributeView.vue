@@ -52,7 +52,7 @@ async function confirmDelete() {
 </script>
 
 <template>
-  <div class="space-y-page">
+  <div class="user-only space-y-page">
     <PageHeader title="Contribuir" />
 
     <div class="flex items-start gap-3 rounded-xl border border-primary/20 bg-secondary p-page">

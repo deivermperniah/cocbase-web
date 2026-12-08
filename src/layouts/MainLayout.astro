@@ -2,15 +2,17 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import AppHeader from "@/components/layout/AppHeader.vue";
 import AppFooter from "@/components/layout/AppFooter.astro";
+import type { Access } from "@/lib/auth";
 
 interface Props {
   title: string;
+  access?: Exclude<Access, "guest">;
 }
 
-const { title } = Astro.props;
+const { title, access } = Astro.props;
 ---
 
-<BaseLayout title={title}>
+<BaseLayout title={title} access={access}>
   <div class="flex min-h-dvh flex-col">
     <AppHeader client:load currentPath={Astro.url.pathname} />
     <main class="w-full flex-1">

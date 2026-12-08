@@ -3,6 +3,6 @@ import MainLayout from "@/layouts/MainLayout.astro";
 import ContributeView from "@/components/contribute/ContributeView.vue";
 ---
 
-<MainLayout title="Contribuir">
+<MainLayout access="user" title="Contribuir">
   <ContributeView client:load />
 </MainLayout>

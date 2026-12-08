@@ -85,7 +85,7 @@ async function confirmDelete() {
 </script>
 
 <template>
-  <div class="space-y-page">
+  <div class="admin-only space-y-page">
     <PageHeader title="Imágenes">
       <template v-if="!loadError" #actions>
         <span class="flex items-center gap-2 text-sm text-white">

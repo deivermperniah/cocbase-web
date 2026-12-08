@@ -2,12 +2,14 @@
 import "@/styles/global.css";
 import ToastContainer from "@/components/layout/ToastContainer.vue";
 import Snowfall from "@/components/layout/Snowfall.astro";
+import type { Access } from "@/lib/auth";
 
 interface Props {
   title: string;
+  access?: Exclude<Access, "guest">;
 }
 
-const { title } = Astro.props;
+const { title, access = null } = Astro.props;
 ---
 
 <!doctype html>
@@ -19,11 +21,16 @@ const { title } = Astro.props;
     <link rel="preload" href="/fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/rubik-latin.woff2" as="font" type="font/woff2" crossorigin />
     <title>{title ? `${title} · cocbase` : "cocbase"}</title>
-    <script is:inline>
-      if (Object.keys(localStorage).some((key) => /^sb-.+-auth-token$/.test(key))) {
+    <script is:inline define:vars={{ access }}>
+      const hasSession = Object.keys(localStorage).some((key) => /^sb-.+-auth-token$/.test(key));
+      const role = localStorage.getItem("cocbase-role");
+      if (hasSession) {
         document.documentElement.setAttribute("data-session", "");
-        if (localStorage.getItem("cocbase-role") === "admin") document.documentElement.setAttribute("data-admin", "");
+        if (role === "admin") document.documentElement.setAttribute("data-admin", "");
       }
+      if (access && !hasSession) location.replace(`/login?redirect=${encodeURIComponent(location.pathname)}`);
+      else if (access === "admin" && role === "user") location.replace("/");
+      else if (access === "user" && role === "admin") location.replace("/panel");
     </script>
   </head>
   <body>

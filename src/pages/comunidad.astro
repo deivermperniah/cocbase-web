@@ -3,6 +3,6 @@ import MainLayout from "@/layouts/MainLayout.astro";
 import ReviewView from "@/components/admin/ReviewView.vue";
 ---
 
-<MainLayout title="Comunidad">
+<MainLayout access="admin" title="Comunidad">
   <ReviewView client:load />
 </MainLayout>

@@ -58,7 +58,7 @@ function openReject(base: Base) {
 </script>
 
 <template>
-  <div class="space-y-page">
+  <div class="admin-only space-y-page">
     <PageHeader
       title="Comunidad"
       :subtitle="pending.length ? `${pending.length} ${pending.length === 1 ? 'base pendiente' : 'bases pendientes'}` : ''"
