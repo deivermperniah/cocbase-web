@@ -8,8 +8,9 @@ Web para explorar y compartir bases de Clash of Clans: catálogo, favoritos, apo
 
 - **Explorar y filtrar** el catálogo de bases por nivel de ayuntamiento y tipo.
 - **Guardar favoritos** y consultarlos en una vista propia.
-- **Contribuir** enviando bases con imagen para revisión.
-- **Administrar** según el rol (usuario / admin): revisar aportes, borrar bases y gestionar imágenes.
+- **Contribuir** enviando bases con imagen para revisión y seguir su estado (en revisión, aprobadas, rechazadas).
+- **Descargar la app** Android (APK) desde `/descargar`.
+- **Administrar** según el rol (usuario / admin): crear bases, revisar aportes, borrar bases y gestionar imágenes.
 
 ## Stack
 
@@ -30,7 +31,9 @@ src/
 │   └── <sección>/      # bases, favorites, contribute, admin, auth, home…
 ├── lib/                # Lógica y consultas a Supabase, por tema
 ├── data/               # Textos estáticos (legales)
+├── assets/images/      # Imágenes optimizadas por Astro (ayuntamientos, bases de ejemplo)
 └── styles/             # Tema global de Tailwind
+public/                 # Fuentes e icono servidos tal cual
 ```
 
 ## Puesta en marcha
@@ -46,7 +49,7 @@ src/
    ```sh
    PUBLIC_SUPABASE_URL=https://<proyecto>.supabase.co
    PUBLIC_SUPABASE_ANON_KEY=<anon key>
-   # Opcional: enlace al APK de la app
+   # Enlace al APK que descarga /descargar (sin él, el botón apunta a /download/cocbase.apk, que no existe)
    PUBLIC_APP_APK_URL=
    ```
 
