@@ -50,6 +50,8 @@ No agregar SEO, accesibilidad, PWA, linters ni tests salvo que se pida explícit
 
 - Si el cambio es visual o interactivo, comprobarlo en el navegador.
 - No escribir datos de prueba en Supabase.
+- Después de cada cambio, revisar el `README.md` y actualizarlo si ya no coincide con el código (funciones, estructura, comandos o variables de entorno).
+- Si se ejecuta el build para probar, borrar después la carpeta generada (`dist/`).
 
 ## Development
 
